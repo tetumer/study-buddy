@@ -222,11 +222,6 @@ self.onmessage = e => {
 `;
 const worker = new Worker(URL.createObjectURL(new Blob([workerCode], { type: "application/javascript" })));
 
-// Prevent crashes if called (dashboard hook)
-function onSessionComplete(subject, minutes) {
-  console.log(`Session complete: ${subject} — ${minutes} min`);
-}
-
 function initStudy() {
   console.log("initStudy: starting");
 
