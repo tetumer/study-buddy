@@ -7,7 +7,7 @@ self.addEventListener("install", event => {
       cache.addAll([
         "index.html",
         "style.css",
-        "main.js",
+        "script.js",
         "icon.png"
       ])
     )
